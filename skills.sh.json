@@ -1,0 +1,22 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Radiants",
+      "description": "Skills for authoring Radiants and RDNA interfaces.",
+      "skills": [
+        "radiants-authoring",
+        "radiants-design-qa"
+      ]
+    },
+    {
+      "title": "RadOS",
+      "description": "Skills for building apps inside the RadOS desktop shell.",
+      "skills": [
+        "rados-app-authoring"
+      ]
+    }
+  ]
+}
+
