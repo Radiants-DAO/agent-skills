@@ -7,7 +7,11 @@
       "description": "Skills for authoring Radiants and RDNA interfaces.",
       "skills": [
         "radiants-authoring",
-        "radiants-design-qa"
+        "radiants-design-qa",
+        "rad-debug",
+        "rad-visual-qa",
+        "rad-design-system-qa",
+        "rad-pretext-authoring"
       ]
     },
     {
@@ -16,7 +20,18 @@
       "skills": [
         "rados-app-authoring"
       ]
+    },
+    {
+      "title": "Paper",
+      "description": "Design workflows that create and compose Paper artboards.",
+      "skills": [
+        "p-brand-import",
+        "p-code-import",
+        "p-component-import",
+        "p-content",
+        "p-design-doc",
+        "p-figma-to-paper"
+      ]
     }
   ]
 }
-
